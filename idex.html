@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sales Layout - 7x50 Table</title>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo-wide" aria-hidden="true">
+        <div class="logo-mark">
+            <img src="imgs/dynamic-octagonal-n-monogram-logo-76239dd2-5af5-434d-998e-bc33a7ff1838.png" width="100%" alt="logo">
+        </div>
+        <div>
+          <div class="logo-text">نور - محل ملابس الأطفال</div>
+          <div class="muted" style="font-size:12px;">القليوبيه قليوب البلد شارع نادي باريس بجوار فرع فودافون</div>
+        </div>
+      </div>
+
+      <div class="price-badge">400 LE — Fixed (No Negotiation)</div>
+    </div>
+
+    <div class="main" role="main">
+      <!-- LEFT: Dashboard -->
+      <aside class="left" aria-label="Sales dashboard">
+        <div class="section-title">معلومات المبيعات</div>
+
+        <div class="cards">
+          <div class="card">
+            <div class="kpi">EGP 12,500</div>
+            <div class="label">إجمالي المبيعات</div>
+            <div class="mini-graphs" style="margin-top:10px">
+              <div class="mini">+8% شهري</div>
+              <div class="mini">Top: منتج A</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="kpi">320</div>
+                <div class="label">الطلبات هذا الشهر</div>
+              </div>
+              <div style="text-align:right">
+                <div class="muted">Avg. Cart</div>
+                <div style="font-weight:800;margin-top:6px">EGP 39</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="kpi">Top Category</div>
+            <div class="label">ملابس أطفال - تيشيرتات</div>
+            <div style="margin-top:8px" class="muted">Best sellers & stock low alerts</div>
+          </div>
+
+          <div class="card">
+            <div class="kpi">تحليلات</div>
+            <div class="label">ملاحظات: زيادة التفاعل في نهاية الأسبوع</div>
+          </div>
+        </div>
+
+        <div class="left-footer">400 LE — السعر ثابت</div>
+      </aside>
+
+      <!-- RIGHT: Table -->
+      <section class="right" aria-label="Main table">
+        <div class="table-header">
+          <div class="info">Inventory / Sales Table</div>
+          <div class="top-controls">
+            <div class="muted">7 Columns × 50 Rows</div>
+            <button class="btn" onclick="downloadHTML()">تحميل HTML</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <div class="table-body">
+            <table id="data-table" aria-describedby="table-desc">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>المنتج</th>
+                  <th>اللون</th>
+                  <th>المقاس</th>
+                  <th>الكمية</th>
+                  <th>السعر (LE)</th>
+                  <th>ملاحظات</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- JS will populate rows -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </div>
+
+<script src="javascript/main.js" ></script>
+</body>
+</html>
